@@ -1,0 +1,11 @@
+node_modules/
+
+# Sortie de compilation (si ton dossier de sortie est 'dist' ou 'build')
+dist/
+lib/
+out/
+build/
+
+# Fichier de build TypeScript
+tsbuildinfo
+node_modules
